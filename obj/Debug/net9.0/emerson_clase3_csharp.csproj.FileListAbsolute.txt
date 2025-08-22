@@ -1,0 +1,14 @@
+C:\Users\Alumno\Desktop\emerson_clase3_csharp\bin\Debug\net9.0\emerson_clase3_csharp.exe
+C:\Users\Alumno\Desktop\emerson_clase3_csharp\bin\Debug\net9.0\emerson_clase3_csharp.deps.json
+C:\Users\Alumno\Desktop\emerson_clase3_csharp\bin\Debug\net9.0\emerson_clase3_csharp.runtimeconfig.json
+C:\Users\Alumno\Desktop\emerson_clase3_csharp\bin\Debug\net9.0\emerson_clase3_csharp.dll
+C:\Users\Alumno\Desktop\emerson_clase3_csharp\bin\Debug\net9.0\emerson_clase3_csharp.pdb
+C:\Users\Alumno\Desktop\emerson_clase3_csharp\obj\Debug\net9.0\emerson_clase3_csharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alumno\Desktop\emerson_clase3_csharp\obj\Debug\net9.0\emerson_clase3_csharp.AssemblyInfoInputs.cache
+C:\Users\Alumno\Desktop\emerson_clase3_csharp\obj\Debug\net9.0\emerson_clase3_csharp.AssemblyInfo.cs
+C:\Users\Alumno\Desktop\emerson_clase3_csharp\obj\Debug\net9.0\emerson_clase3_csharp.csproj.CoreCompileInputs.cache
+C:\Users\Alumno\Desktop\emerson_clase3_csharp\obj\Debug\net9.0\emerson_clase3_csharp.dll
+C:\Users\Alumno\Desktop\emerson_clase3_csharp\obj\Debug\net9.0\refint\emerson_clase3_csharp.dll
+C:\Users\Alumno\Desktop\emerson_clase3_csharp\obj\Debug\net9.0\emerson_clase3_csharp.pdb
+C:\Users\Alumno\Desktop\emerson_clase3_csharp\obj\Debug\net9.0\emerson_clase3_csharp.genruntimeconfig.cache
+C:\Users\Alumno\Desktop\emerson_clase3_csharp\obj\Debug\net9.0\ref\emerson_clase3_csharp.dll
